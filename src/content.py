@@ -51,7 +51,7 @@ EXPERIENCE = [
         "title": "Finite-difference solvers, from the discretisation up",
         "org": "CSIR–National Aerospace Laboratories, Bengaluru",
         "role": "Research intern, Computational and Theoretical Fluid Dynamics division, 2026",
-        "people": "Supervisor: V.&nbsp;K. Suman, Senior Principal Scientist",
+        "people": "Supervisor: Dr. V.&nbsp;K. Suman, Senior Principal Scientist",
         "body": [
             "Six modules written without CFD libraries, each scheme derived by hand, implemented in "
             "Python and then tested against something that could prove it wrong: the linear "
