@@ -5,8 +5,8 @@ Strings are HTML: use &nbsp; between a number and its unit, and <a href="...">..
 """
 
 BASE_URL = "https://sammyjankis19302.github.io/"
-UPDATED = "2026-11-25"          # shown in the footer and written to sitemap.xml
-UPDATED_TEXT = "November 2026"
+UPDATED = "2026-12-25"          # shown in the footer and written to sitemap.xml
+UPDATED_TEXT = "December 2026"
 
 NAME = "Akula Uday Kiran"
 EMAIL = "sammyjankis19302@gmail.com"
@@ -151,6 +151,26 @@ PROJECTS_LEAD = [
         "figure": ("fig-gd", "Numerical schlieren of a double wedge at Mach 3 with the measured leading-edge shock",
                    "Numerical schlieren of the Mach&nbsp;3 smooth-wall solution, with the leading-edge shock "
                    "measured from the flow field."),
+    },
+    {
+        "title": "Flutter of a nylon wing, in Nastran and without it",
+        "context": "Theory of Aeroelasticity experiential learning, 7th semester, five students; my part was Patran, Nastran and the neural network",
+        "guide": "Guided by Dr. Promio Charles F",
+        "body": [
+            "At what airspeed does a small solid nylon wing start to shake itself apart? I modelled a "
+            "50&nbsp;mm by 200&nbsp;mm NACA&nbsp;0008 in MSC Patran and Nastran: its natural modes (SOL&nbsp;103), "
+            "its flutter (SOL&nbsp;145), and its response to a kick and to shaking in the air stream (SOL&nbsp;146). "
+            "A neural network predicts the pressure on a wing section and hands it to Nastran as a load "
+            "(SOL&nbsp;101).",
+            "Flutter begins at 102.0&nbsp;m/s and 121.7&nbsp;Hz. An independent solver, with its own finite "
+            "elements and doublet lattice, says 101.8&nbsp;m/s. We had also presented a divergence speed of "
+            "190&nbsp;m/s, and it does not exist: when this wing bends, its sections arch, and the lift of the "
+            "arch turns the nose back down.",
+        ],
+        "repo": "naca0008-wing-flutter",
+        "figure": ("fig-flutter", "A wing bent and twisted in its flutter mode, above a plot of damping against airspeed that crosses zero at 102 metres per second",
+                   "Above, the flutter mode, drawn far larger than life. Below, damping against airspeed: above "
+                   "zero, the motion grows."),
     },
     {
         "title": "Non-linear capture boundary for electromagnetic CubeSat docking",
@@ -334,6 +354,7 @@ YEARS = [
         ("2026", "Research intern, CSIR–National Aerospace Laboratories: finite-difference solvers from scratch"),
         ("November 2026", "Started publishing my projects on GitHub"),
         ("November 2026", "Finished the rocket engine study and the radiator model"),
+        ("December 2026", "Flutter of a nylon wing in Patran and Nastran, with a neural network for the pressure"),
         ("", "Applying for MS programmes for autumn 2027"),
     ]),
 ]
@@ -380,8 +401,8 @@ TOOLS = [
     ("Programming", "Python (NumPy, SciPy, Matplotlib, PyTorch), C, MATLAB, Bash, Git, LaTeX, gnuplot"),
     ("Propulsion", "RPA, CFturbo, Cantera and CoolProp: equilibrium chemistry, nozzle design, cycle "
                    "power balance and meanline turbomachinery"),
-    ("Structures and systems", "ANSYS Mechanical, APDL and Explicit Dynamics, Nastran/Patran, STK, HFSS, "
-                               "Simulink"),
+    ("Structures and systems", "ANSYS Mechanical, APDL and Explicit Dynamics; MSC Patran and Nastran "
+                               "(SOL&nbsp;101, 103, 145 and 146); STK, HFSS, Simulink"),
     ("Design and making", "SolidWorks, CATIA, Fusion, FreeCAD; CNC and lathe machining, casting, FDM and "
                           "SLA 3D printing; Arduino and STM32"),
 ]
